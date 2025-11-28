@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "titulo": "Estudar React",
+    "descricao": "Revisar conceitos de hooks e componentes",
+    "concluida": false,
+    "dataCriacao": "2025-11-28"
+  },
+  {
+    "id": 2,
+    "titulo": "Fazer compras",
+    "descricao": "Comprar frutas e vegetais no mercado",
+    "concluida": true,
+    "dataCriacao": "2025-11-27"
+  },
+  {
+    "id": 3,
+    "titulo": "Exercícios físicos",
+    "descricao": "Treino de 30 minutos na academia",
+    "concluida": false,
+    "dataCriacao": "2025-11-28"
+  }
+]
